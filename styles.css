@@ -788,12 +788,61 @@ h1 {
   background: #FFFFFF;
   border: 1px solid var(--line);
   border-top: 3px solid var(--navy);
-  padding: clamp(24px, 2.6vw, 32px);
+  padding: clamp(20px, 2.2vw, 28px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
+  gap: 20px;
   transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.podcast-card__thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--navy-d);
+  border: 1px solid var(--line);
+}
+
+.podcast-card__thumb picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.podcast-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.35s ease;
+}
+
+.podcast-card:hover .podcast-card__thumb img {
+  transform: scale(1.03);
+}
+
+.podcast-card__thumb--placeholder {
+  background: linear-gradient(145deg, rgba(29, 48, 66, 0.06) 0%, rgba(216, 196, 155, 0.16) 100%);
+  border: 1px dashed rgba(29, 48, 66, 0.24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--navy);
+}
+
+.podcast-card__thumb--placeholder span {
+  font: 700 11.5px / 1 var(--body);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--olive-d);
+}
+
+.podcast-card__body {
+  flex: 1 1 auto;
 }
 
 .podcast-card:hover {

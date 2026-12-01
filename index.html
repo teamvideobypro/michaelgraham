@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="/assets/img/hero-blue-jacket.webp" type="image/webp">
-  <link rel="stylesheet" href="/styles.css?v=3.5">
+  <link rel="stylesheet" href="/styles.css?v=3.6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -335,6 +335,24 @@
 
         <div class="podcasts__grid">
           <article class="podcast-card">
+            <a
+              class="podcast-card__thumb"
+              href="https://podcasts.apple.com/no/podcast/247-the-american-blueprint-grit-hope-and/id1497746915?i=1000729480541&l=nb"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Listen to Sophie Alcorn Podcast Episode 247 with Michael Graham"
+            >
+              <picture>
+                <source type="image/webp" srcset="/assets/img/podcast-sophie-alcorn.webp">
+                <img
+                  src="/assets/img/podcast-sophie-alcorn.jpg"
+                  alt="Sophie Alcorn Podcast Episode 247: The American Blueprint: Grit, Hope, and Resilience with Michael Graham"
+                  width="480"
+                  height="480"
+                  loading="lazy"
+                >
+              </picture>
+            </a>
             <div class="podcast-card__body">
               <p class="podcast-card__meta">Apple Podcasts &middot; Oct 2025 &middot; 54 min</p>
               <p class="podcast-card__show">Sophie Alcorn Podcast</p>
@@ -354,6 +372,24 @@
           </article>
 
           <article class="podcast-card">
+            <a
+              class="podcast-card__thumb"
+              href="https://podcasts.apple.com/us/podcast/colonel-michael-graham-author-of-the-united/id1820177397?i=1000736145061"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Listen to Military Veterans In Law Podcast with Colonel Michael Graham"
+            >
+              <picture>
+                <source type="image/webp" srcset="/assets/img/podcast-military-veterans.webp">
+                <img
+                  src="/assets/img/podcast-military-veterans.jpg"
+                  alt="Colonel Michael Graham on Military Veterans In Law Podcast"
+                  width="480"
+                  height="480"
+                  loading="lazy"
+                >
+              </picture>
+            </a>
             <div class="podcast-card__body">
               <p class="podcast-card__meta">Apple Podcasts &middot; Nov 2025 &middot; 1h 5m</p>
               <p class="podcast-card__show">Military Veterans In Law Podcast</p>
@@ -372,8 +408,16 @@
             </a>
           </article>
 
-          <!-- PODCAST 3 PLACEHOLDER: Replace this <article> with the January podcast link, title, and description when available -->
+          <!-- PODCAST 3 PLACEHOLDER: Replace this <article> with the January podcast thumbnail, link, title, and description when available -->
           <article class="podcast-card podcast-card--placeholder" aria-label="Upcoming January podcast appearance">
+            <div class="podcast-card__thumb podcast-card__thumb--placeholder" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" x2="12" y1="19" y2="22"/>
+              </svg>
+              <span>January Episode</span>
+            </div>
             <div class="podcast-card__body">
               <p class="podcast-card__meta">Apple Podcasts &middot; Expected January</p>
               <p class="podcast-card__show">Upcoming Appearance</p>

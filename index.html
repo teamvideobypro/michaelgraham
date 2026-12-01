@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="/assets/img/hero-blue-jacket.webp" type="image/webp">
-  <link rel="stylesheet" href="/styles.css?v=3.4">
+  <link rel="stylesheet" href="/styles.css?v=3.5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -325,6 +325,69 @@
       </div>
     </section>
 
+    <!-- SECTION: PODCASTS -->
+    <section class="podcasts" id="podcasts" aria-labelledby="podcasts-h">
+      <div class="wrap">
+        <div class="podcasts__top">
+          <h2 id="podcasts-h">Podcasts</h2>
+          <p>Conversations on leadership, service, and the principles behind an exceptional life.</p>
+        </div>
+
+        <div class="podcasts__grid">
+          <article class="podcast-card">
+            <div class="podcast-card__body">
+              <p class="podcast-card__meta">Apple Podcasts &middot; Oct 2025 &middot; 54 min</p>
+              <p class="podcast-card__show">Sophie Alcorn Podcast</p>
+              <h3>247: The American Blueprint: Grit, Hope, and Resilience with Michael Graham</h3>
+              <p class="podcast-card__desc">
+                A conversation with Michael Graham spanning military service, entrepreneurship, and law, sharing insights from his book <em>United Traits of America</em>.
+              </p>
+            </div>
+            <a
+              class="podcast-card__link"
+              href="https://podcasts.apple.com/no/podcast/247-the-american-blueprint-grit-hope-and/id1497746915?i=1000729480541&l=nb"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Listen on Apple Podcasts <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="podcast-card">
+            <div class="podcast-card__body">
+              <p class="podcast-card__meta">Apple Podcasts &middot; Nov 2025 &middot; 1h 5m</p>
+              <p class="podcast-card__show">Military Veterans In Law Podcast</p>
+              <h3>Colonel Michael Graham: Author of The United Traits of America</h3>
+              <p class="podcast-card__desc">
+                Michael Graham discusses nearly four decades in uniform—rising from E1 Private to O6 Colonel across active duty and Army Reserve assignments—alongside his career in law.
+              </p>
+            </div>
+            <a
+              class="podcast-card__link"
+              href="https://podcasts.apple.com/us/podcast/colonel-michael-graham-author-of-the-united/id1820177397?i=1000736145061"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Listen on Apple Podcasts <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- PODCAST 3 PLACEHOLDER: Replace this <article> with the January podcast link, title, and description when available -->
+          <article class="podcast-card podcast-card--placeholder" aria-label="Upcoming January podcast appearance">
+            <div class="podcast-card__body">
+              <p class="podcast-card__meta">Apple Podcasts &middot; Expected January</p>
+              <p class="podcast-card__show">Upcoming Appearance</p>
+              <h3>New Podcast Episode Coming in January</h3>
+              <p class="podcast-card__desc">
+                Space reserved for Michael Graham’s upcoming January podcast appearance. The direct episode link and details will be published here once released.
+              </p>
+            </div>
+            <span class="podcast-card__status">Coming January</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- SECTION: COURSES -->
     <section class="courses" id="courses" aria-labelledby="courses-h">
       <div class="wrap courses__grid">
@@ -358,9 +421,25 @@
       <div class="wrap">
         <h2 id="inq-h">Invite Michael to Your Event</h2>
         <div class="inquire__grid">
-          <p class="inquire__intro">
-            Share your inquiry details below. Michael’s executive team will follow up directly via email to coordinate details and next steps. You can also reach out directly via email at <a href="mailto:inquiries@michaelgraham.com" class="inquire__mailto">inquiries@michaelgraham.com</a>.
-          </p>
+          <div class="inquire__side">
+            <p class="inquire__intro">
+              Share your inquiry details below. Michael’s executive team will follow up directly via email to coordinate details and next steps. You can also reach out directly via email at <a href="mailto:inquiries@michaelgraham.com" class="inquire__mailto">inquiries@michaelgraham.com</a>.
+            </p>
+
+            <!-- VIDEO PLACEHOLDER: Replace .video-placeholder__inner with the client's <video> or <iframe> embed when the final video file is provided -->
+            <div class="video-placeholder" id="inquire-video-slot" role="region" aria-label="Michael Graham video preview placeholder">
+              <div class="video-placeholder__inner">
+                <div class="video-placeholder__play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.8-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/>
+                  </svg>
+                </div>
+                <p class="video-placeholder__eyebrow">Speaker Reel &middot; Michael Graham</p>
+                <p class="video-placeholder__title">Video Introduction Coming Soon</p>
+                <p class="video-placeholder__sub">Official speaking video will be embedded here.</p>
+              </div>
+            </div>
+          </div>
 
           <div>
             <div id="inquiry-status" class="confirm" role="status" aria-live="polite" hidden></div>

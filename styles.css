@@ -747,6 +747,130 @@ h1 {
   border: 1px solid rgba(29, 48, 66, 0.1);
 }
 
+/* --------------------------------------------------------------------------
+   Podcasts Section
+   -------------------------------------------------------------------------- */
+
+.podcasts {
+  background: var(--white);
+  padding: clamp(52px, 6vw, 88px) 0px;
+  border-top: 1px solid var(--line);
+}
+
+.podcasts__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px 48px;
+  margin-bottom: clamp(32px, 4vw, 52px);
+}
+
+.podcasts__top h2 {
+  font-size: clamp(38px, 4.8vw, 76px);
+  line-height: 0.95;
+  color: var(--navy);
+}
+
+.podcasts__top p {
+  font-size: 17px;
+  color: var(--slate);
+  max-width: 440px;
+  line-height: 1.55;
+}
+
+.podcasts__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0px, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+}
+
+.podcast-card {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: clamp(24px, 2.6vw, 32px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.podcast-card:hover {
+  border-top-color: var(--gold);
+  box-shadow: 0 14px 32px rgba(20, 34, 47, 0.08);
+}
+
+.podcast-card__meta {
+  font: 700 11.5px / 1.3 var(--body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--olive-d);
+  margin-bottom: 10px;
+}
+
+.podcast-card__show {
+  font: 700 13px / 1.3 var(--body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.podcast-card h3 {
+  font-size: clamp(21px, 1.9vw, 26px);
+  line-height: 1.12;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.podcast-card__desc {
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--slate);
+}
+
+.podcast-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  font: 700 12.5px / 1 var(--body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--navy);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 5px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.podcast-card__link:hover {
+  color: var(--olive-d);
+  border-color: var(--olive-d);
+}
+
+.podcast-card--placeholder {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px dashed rgba(29, 48, 66, 0.28);
+  border-top: 3px dashed var(--gold);
+}
+
+.podcast-card--placeholder:hover {
+  box-shadow: none;
+}
+
+.podcast-card__status {
+  display: inline-block;
+  align-self: flex-start;
+  font: 700 11.5px / 1 var(--body);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--olive-d);
+  border: 1px solid rgba(74, 85, 49, 0.35);
+  padding: 7px 12px;
+}
+
 .book h3 {
   font-size: clamp(24px, 2.4vw, 36px);
   color: var(--navy);
@@ -933,10 +1057,75 @@ h1 {
   margin-top: clamp(28px, 3.2vw, 44px);
 }
 
+.inquire__side {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
 .inquire__intro {
   font-size: 19px;
-  max-width: 360px;
+  max-width: 380px;
   line-height: 1.5;
+}
+
+.video-placeholder {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(145deg, var(--navy) 0%, var(--navy-d) 100%);
+  border: 1px solid rgba(29, 48, 66, 0.2);
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 16px 36px rgba(20, 34, 47, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.video-placeholder__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.video-placeholder__play {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  background: rgba(255, 252, 245, 0.08);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  padding-left: 3px;
+}
+
+.video-placeholder__eyebrow {
+  font: 700 11px / 1.2 var(--body);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.video-placeholder__title {
+  font: 400 22px / 1.05 var(--head);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--white);
+}
+
+.video-placeholder__sub {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: rgba(255, 252, 245, 0.78);
+  max-width: 260px;
 }
 
 .inquire__mailto {
@@ -1150,8 +1339,12 @@ h1 {
   .inquire__grid {
     grid-template-columns: 1fr;
   }
-  .inquire__intro {
+  .inquire__intro,
+  .video-placeholder {
     max-width: 560px;
+  }
+  .podcasts__grid {
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
   }
   .nav__links {
     display: none;
@@ -1264,6 +1457,13 @@ h1 {
   .books__grid {
     grid-template-columns: 1fr;
     gap: 64px;
+  }
+  .podcasts__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .podcasts__grid {
+    grid-template-columns: 1fr;
   }
   .courses__grid {
     grid-template-columns: minmax(0px, 1fr);

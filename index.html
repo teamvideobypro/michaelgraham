@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="/assets/img/hero-blue-jacket.webp" type="image/webp">
-  <link rel="stylesheet" href="/styles.css?v=3.6">
+  <link rel="stylesheet" href="/styles.css?v=3.7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -470,18 +470,18 @@
               Share your inquiry details below. Michael’s executive team will follow up directly via email to coordinate details and next steps. You can also reach out directly via email at <a href="mailto:inquiries@michaelgraham.com" class="inquire__mailto">inquiries@michaelgraham.com</a>.
             </p>
 
-            <!-- VIDEO PLACEHOLDER: Replace .video-placeholder__inner with the client's <video> or <iframe> embed when the final video file is provided -->
-            <div class="video-placeholder" id="inquire-video-slot" role="region" aria-label="Michael Graham video preview placeholder">
-              <div class="video-placeholder__inner">
-                <div class="video-placeholder__play" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
-                    <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.8-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/>
-                  </svg>
-                </div>
-                <p class="video-placeholder__eyebrow">Speaker Reel &middot; Michael Graham</p>
-                <p class="video-placeholder__title">Video Introduction Coming Soon</p>
-                <p class="video-placeholder__sub">Official speaking video will be embedded here.</p>
-              </div>
+            <div class="video-placeholder video-placeholder--active" id="inquire-video-slot" role="region" aria-label="Michael Graham speaking video">
+              <video
+                class="video-placeholder__media"
+                controls
+                playsinline
+                preload="metadata"
+                width="1280"
+                height="720"
+              >
+                <source src="/assets/video/michael-graham-intro.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+              </video>
             </div>
           </div>
 

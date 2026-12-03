@@ -1122,7 +1122,7 @@ h1 {
   width: 100%;
   max-width: 380px;
   aspect-ratio: 16 / 9;
-  background: linear-gradient(145deg, var(--navy) 0%, var(--navy-d) 100%);
+  background: var(--navy-d);
   border: 1px solid rgba(29, 48, 66, 0.2);
   border-bottom: 3px solid var(--gold);
   box-shadow: 0 16px 36px rgba(20, 34, 47, 0.14);
@@ -1132,6 +1132,18 @@ h1 {
   padding: 24px;
   position: relative;
   overflow: hidden;
+}
+
+.video-placeholder--active {
+  padding: 0px;
+}
+
+.video-placeholder__media {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #000000;
 }
 
 .video-placeholder__inner {
